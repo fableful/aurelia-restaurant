@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Tasting Menu — AURELIA</title>
+<meta name="description" content="Seven-course seasonal tasting menu at AURELIA. €285 per person.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+<body data-page="internal">
+
+<div id="cursor-dot"></div><div id="cursor-ring"></div>
+
+<div id="loader">
+  <div><span class="letter">A</span><span class="letter">U</span><span class="letter">R</span><span class="letter">E</span><span class="letter">L</span><span class="letter">I</span><span class="letter">A</span></div>
+  <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
+</div>
+
+<header id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link active">Menu</a>
+      <a href="story.html" class="nav-link">Story</a>
+      <a href="chef.html" class="nav-link">Chef</a>
+      <a href="reservations.html" class="nav-link">Reserve</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="reservations.html" class="btn-nav" data-magnetic="0.2"><span>Book a Table</span></a>
+      <button id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer">
+  <button id="drawer-close">&times;</button>
+  <nav>
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html">Story</a>
+    <a href="chef.html">Chef</a><a href="reservations.html">Reservations</a>
+    <a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+  </nav>
+</div>
+
+<main>
+
+<section class="page-hero">
+  <div class="wide">
+    <p class="section-tag hero-fade">The Tasting Menu · Summer 2026</p>
+    <h1 class="h-hero">
+      <span class="hero-line"><span class="reveal-word"><span>Seven courses.</span></span></span>
+      <span class="hero-line"><span class="reveal-word italic text-gold"><span>One evening.</span></span></span>
+    </h1>
+    <p class="p-large hero-fade mt-3" style="max-width:620px;">
+      €285 per person · Wine pairing from €165 · Vegetarian, pescatarian, and gluten-free available with 48 hours' notice.
+    </p>
+    <div class="hero-fade mt-4" style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <a href="reservations.html" class="btn btn-primary" data-magnetic="0.2"><span>Reserve a Table →</span></a>
+      <a href="#courses" class="btn btn-outline" data-magnetic="0.2"><span>See Courses</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="section section-cream">
+  <div class="wide">
+
+    <article id="amuse" class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/02-dish-amuse.jpg" alt="Sea Buckthorn & Butter"></div></div>
+      <div class="reveal reveal-delay-1">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">I.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Amuse</span>
+        </div>
+        <h2 class="h2 mb-2">Sea Buckthorn &amp; Butter</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">A single bite — sour, salt, breath of smoke.</p>
+        <p class="op-80 mb-3">House-cultured Normandy butter, sea buckthorn compressed with juniper smoke, sourdough from our 2019 mother.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Normandy butter · sea buckthorn · juniper · house sourdough · Maldon salt</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Champagne Selosse, Substance NV</p>
+      </div>
+    </article>
+    <div class="divider mb-6"></div>
+
+    <article class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal" style="order:2;"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/03-dish-starter.jpg" alt="Beetroot & Yogurt"></div></div>
+      <div class="reveal reveal-delay-1" style="order:1;">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">II.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Starter</span>
+        </div>
+        <h2 class="h2 mb-2">Beetroot &amp; Yogurt</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">Earth and cream, brought closer by fire.</p>
+        <p class="op-80 mb-3">Compressed beetroot from Île-de-France, aged goat yogurt, dill oil pressed the morning of service, pickled shallots.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Beetroot · aged goat yogurt · dill oil · pickled shallot · edible flowers</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Sancerre Domaine Vacheron 2021</p>
+      </div>
+    </article>
+    <div class="divider mb-6"></div>
+
+    <article id="fish" class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/04-dish-fish.jpg" alt="Turbot & Elderflower"></div></div>
+      <div class="reveal reveal-delay-1">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">III.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Fish</span>
+        </div>
+        <h2 class="h2 mb-2">Turbot &amp; Elderflower</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">The sea, softened by June's memory.</p>
+        <p class="op-80 mb-3">Line-caught Cornish turbot, elderflower vinegar reduction, sea grapes, brown butter emulsion, lemon verbena from our garden.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Cornish turbot · elderflower vinegar · sea grapes · brown butter · lemon verbena</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Chablis Premier Cru Fourchaume 2019</p>
+      </div>
+    </article>
+    <div class="divider mb-6"></div>
+
+    <article id="main" class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal" style="order:2;"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/05-dish-main.jpg" alt="Aged Beef & Bone Marrow"></div></div>
+      <div class="reveal reveal-delay-1" style="order:1;">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">IV.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Main</span>
+        </div>
+        <h2 class="h2 mb-2">Aged Beef &amp; Bone Marrow</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">Patience served on a plate.</p>
+        <p class="op-80 mb-3">Rare-breed cattle from Auvergne, dry-aged sixty-five days. Roasted bone marrow, fermented black garlic, Cornish sea herbs, smoked shallot jus.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Auvergne beef · bone marrow · black garlic · sea herbs · aged soy · smoked shallot jus</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Côte-Rôtie Guigal La Landonne 2015</p>
+      </div>
+    </article>
+    <div class="divider mb-6"></div>
+
+    <article class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/06-dish-cheese.jpg" alt="Époisses & Walnut"></div></div>
+      <div class="reveal reveal-delay-1">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">V.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Cheese</span>
+        </div>
+        <h2 class="h2 mb-2">Époisses &amp; Walnut</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">The end of the meal, quietly announced.</p>
+        <p class="op-80 mb-3">Aged six-week Époisses de Bourgogne from Fromagerie Berthaut, black walnut jam, aged sourdough crackers, fennel pollen honeycomb.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Époisses de Bourgogne · black walnut · aged sourdough · fennel pollen · honeycomb</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Vin Jaune Château-Chalon 2010</p>
+      </div>
+    </article>
+    <div class="divider mb-6"></div>
+
+    <article class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal" style="order:2;"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/07-dish-predessert.jpg" alt="Cucumber & Verbena Sorbet"></div></div>
+      <div class="reveal reveal-delay-1" style="order:1;">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">VI.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Pre-Dessert</span>
+        </div>
+        <h2 class="h2 mb-2">Cucumber &amp; Verbena Sorbet</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">A cleansing pause — cool, green, alive.</p>
+        <p class="op-80 mb-3">House-grown lemon verbena, cucumber granita, a whisper of gin. Served between courses to reset the palate.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Cucumber · lemon verbena · gin · lime zest · elderflower</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Riesling Trocken Keller 2020</p>
+      </div>
+    </article>
+    <div class="divider mb-6"></div>
+
+    <article id="dessert" class="grid-2 mb-6" style="align-items:center; gap:5rem;">
+      <div class="reveal"><div class="dish-img" style="aspect-ratio:1/1;"><img src="images/08-dish-dessert.jpg" alt="Chocolate & Olive Oil"></div></div>
+      <div class="reveal reveal-delay-1">
+        <div style="display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem;">
+          <span class="italiana text-gold" style="font-size:4rem; line-height:1;">VII.</span>
+          <span class="mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Dessert</span>
+        </div>
+        <h2 class="h2 mb-2">Chocolate &amp; Olive Oil</h2>
+        <p class="p-italic op-90 mb-3" style="font-size:1.4rem;">Bitter meets bright — the evening ends where it began.</p>
+        <p class="op-80 mb-3">72% Valrhona single-origin chocolate ganache, cold-pressed Andalusian olive oil, Maldon flakes, cocoa nib crumble.</p>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Ingredients</p>
+        <p class="op-70 mb-3" style="font-size:0.9rem;">Valrhona 72% · Andalusian olive oil · cocoa nibs · Maldon salt · dark chocolate</p>
+        <p class="italiana" style="color:var(--wine); font-size:1.1rem;">Pairing · Maury Domaine Pouderoux 2018</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wide">
+    <div class="text-center mb-6">
+      <p class="section-tag section-tag-dark reveal" style="justify-content:center;">The Wine Journey</p>
+      <h2 class="h1 reveal">Three <em class="text-gold-2">pairings.</em></h2>
+      <p class="p-large op-80 reveal reveal-delay-1 mt-2" style="max-width:600px; margin:0 auto;">
+        Curated by Sommelier Marion Delacroix from a cellar of over 800 references.
+      </p>
+    </div>
+
+    <div class="grid-3 mt-6">
+      <div class="reveal" style="padding:3rem 2.5rem; border:1px solid rgba(245,239,228,0.15); background:rgba(245,239,228,0.03);">
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Classic</p>
+        <p class="italiana text-gold-2 mb-2" style="font-size:3.5rem; line-height:1;">€165</p>
+        <p class="italiana italic op-70 mb-3" style="font-size:1.2rem;">Six wines · France</p>
+        <p class="op-85" style="font-size:0.95rem; line-height:1.75;">Six classic French wines from Burgundy, Loire, Champagne, and Rhône. A grounded companion to every course.</p>
+      </div>
+      <div class="reveal reveal-delay-1" style="padding:3rem 2.5rem; border:2px solid var(--gold-2); background:rgba(184,137,90,0.08); position:relative;">
+        <span style="position:absolute; top:1.5rem; right:1.5rem; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold-2);">Recommended</span>
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Sommelier's Choice</p>
+        <p class="italiana text-gold-2 mb-2" style="font-size:3.5rem; line-height:1;">€245</p>
+        <p class="italiana italic op-70 mb-3" style="font-size:1.2rem;">Seven wines · Old World</p>
+        <p class="op-85" style="font-size:0.95rem; line-height:1.75;">Marion's personal selection from Old World masters — including a Grand Cru Burgundy and a Sicilian orange wine that will surprise you.</p>
+      </div>
+      <div class="reveal reveal-delay-2" style="padding:3rem 2.5rem; border:1px solid rgba(245,239,228,0.15); background:rgba(245,239,228,0.03);">
+        <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Rare Cellar</p>
+        <p class="italiana text-gold-2 mb-2" style="font-size:3.5rem; line-height:1;">€485</p>
+        <p class="italiana italic op-70 mb-3" style="font-size:1.2rem;">Seven wines · Private reserve</p>
+        <p class="op-85" style="font-size:0.95rem; line-height:1.75;">From our private cellar. Includes a 1978 Château Rayas Burgundy and a vintage Champagne rarely seen outside of auction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="wide">
+    <div class="grid-2" style="align-items:start; gap:5rem;">
+      <div class="reveal">
+        <p class="section-tag">Dietary Care</p>
+        <h2 class="h1 mb-3">Every diet, <em class="text-gold">equal care.</em></h2>
+        <p class="p-large mb-3">A dietary restriction is not a limitation — it is an invitation. Some of our finest creations began with a guest who couldn't eat something.</p>
+        <p class="italiana text-gold" style="font-size:1.3rem;">— Chef Aurélien Moreau</p>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <ul style="list-style:none; padding:0;">
+          <li style="padding:1.25rem 0; border-bottom:1px solid rgba(20,18,16,0.1); display:flex; gap:1.5rem; align-items:start;">
+            <span class="italiana text-gold" style="font-size:1.5rem; line-height:1;">→</span>
+            <div><p class="serif h4 mb-1">Full Vegetarian Tasting</p><p class="op-70" style="font-size:0.95rem;">Same €285, designed course by course. Not an afterthought.</p></div>
+          </li>
+          <li style="padding:1.25rem 0; border-bottom:1px solid rgba(20,18,16,0.1); display:flex; gap:1.5rem; align-items:start;">
+            <span class="italiana text-gold" style="font-size:1.5rem; line-height:1;">→</span>
+            <div><p class="serif h4 mb-1">Pescatarian &amp; Gluten-Free</p><p class="op-70" style="font-size:0.95rem;">Every course adapted while preserving the tasting's arc.</p></div>
+          </li>
+          <li style="padding:1.25rem 0; border-bottom:1px solid rgba(20,18,16,0.1); display:flex; gap:1.5rem; align-items:start;">
+            <span class="italiana text-gold" style="font-size:1.5rem; line-height:1;">→</span>
+            <div><p class="serif h4 mb-1">All Allergies Accommodated</p><p class="op-70" style="font-size:0.95rem;">With 48 hours' notice, we can adapt to any restriction.</p></div>
+          </li>
+          <li style="padding:1.25rem 0; display:flex; gap:1.5rem; align-items:start;">
+            <span class="italiana text-gold" style="font-size:1.5rem; line-height:1;">→</span>
+            <div><p class="serif h4 mb-1">Dairy-Free Adaptations</p><p class="op-70" style="font-size:0.95rem;">Available on request. Our cheese course becomes a savory alternative.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" style="padding:8rem 3rem;">
+  <div class="narrow text-center">
+    <h2 class="h-hero reveal mb-3">Ready to <em class="text-gold-2">begin?</em></h2>
+    <div class="reveal reveal-delay-1"><a href="reservations.html" class="btn btn-cream" data-magnetic="0.2"><span>Reserve Your Evening →</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wide">
+    <div class="footer-huge">AURELIA</div>
+    <div class="footer-grid">
+      <div><p class="footer-brand">AURELIA</p><p style="font-size:0.9rem; opacity:0.6; max-width:250px;">Modern European tasting menu. Twelve seats. Every evening.</p></div>
+      <div><p class="footer-label">Discover</p><ul><li><a href="menu.html">Tasting Menu</a></li><li><a href="chef.html">The Chef</a></li><li><a href="story.html">Our Story</a></li><li><a href="journal.html">Journal</a></li></ul></div>
+      <div><p class="footer-label">Visit</p><ul><li><a href="reservations.html">Reservations</a></li><li><a href="contact.html">Contact</a></li><li><a href="contact.html#faq">FAQ</a></li></ul></div>
+      <div><p class="footer-label">Address</p><ul><li>12 Rue de la Providence</li><li>75006 Paris, France</li><li>+33 1 42 00 00 00</li><li>hello@aurelia-paris.fr</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Restaurant AURELIA · Michelin Guide 2024–2026</p><p>Privacy · Terms</p></div>
+  </div>
+</footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

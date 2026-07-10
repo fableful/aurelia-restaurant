@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELIA — Two Michelin Stars · Paris · Since 1987</title>
+<meta name="description" content="AURELIA — Two-Michelin-star restaurant in Saint-Germain-des-Prés, Paris. Seven-course seasonal tasting menu by Chef Aurélien Moreau.">
+<meta property="og:title" content="AURELIA — Two Michelin Stars · Paris">
+<meta property="og:description" content="A study in restraint & reverence. Twelve seats. One tasting.">
+<meta name="theme-color" content="#141210">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+<body class="hero-dark">
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<div id="loader">
+  <div>
+    <span class="letter">A</span><span class="letter">U</span><span class="letter">R</span><span class="letter">E</span><span class="letter">L</span><span class="letter">I</span><span class="letter">A</span>
+  </div>
+  <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
+  <div id="loader-note">Preparing your evening</div>
+  <div id="loader-count">0</div>
+</div>
+
+<header id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="story.html" class="nav-link">Story</a>
+      <a href="chef.html" class="nav-link">Chef</a>
+      <a href="reservations.html" class="nav-link">Reserve</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="reservations.html" class="btn-nav" data-magnetic="0.2"><span>Book a Table</span></a>
+      <button id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer">
+  <button id="drawer-close">&times;</button>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="story.html">Story</a>
+    <a href="chef.html">Chef</a>
+    <a href="reservations.html">Reservations</a>
+    <a href="journal.html">Journal</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg ken-burns">
+    <img src="images/01-hero.jpg" alt="AURELIA restaurant interior at night">
+  </div>
+  <div class="hero-content">
+    <p class="hero-fade mega-track" style="font-size:11px; text-transform:uppercase; opacity:0.85; margin-bottom:1.75rem;">
+      ★ ★ Michelin · Paris · Since 1987
+    </p>
+    <h1 class="serif h-hero" style="margin-bottom:2rem;">
+      <span class="hero-line"><span class="reveal-word"><span>A study in</span></span></span>
+      <span class="hero-line"><span class="reveal-word italic" style="color:var(--gold-2);"><span>restraint &amp; reverence.</span></span></span>
+    </h1>
+    <p class="hero-fade" style="max-width:540px; font-size:1.15rem; opacity:0.9; margin-bottom:2.5rem;">
+      Chef Aurélien Moreau presents a seasonal European tasting menu rooted in memory, place, and quiet obsession. Twelve seats. One tasting. Every evening.
+    </p>
+    <div class="hero-fade" style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <a href="reservations.html" class="btn btn-cream" data-magnetic="0.2"><span>Reserve a Table →</span></a>
+      <a href="menu.html" class="btn btn-outline-cream" data-magnetic="0.2"><span>Explore the Menu</span></a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section style="background:var(--ink); color:var(--cream); padding:3.5rem 2rem;">
+  <div class="wide grid-4" style="text-align:center;">
+    <div class="reveal">
+      <div class="italiana" style="font-size:3.5rem; color:var(--gold-2);">★★</div>
+      <div style="font-size:10px; letter-spacing:0.35em; text-transform:uppercase; opacity:0.7; margin-top:0.5rem;">Michelin Guide</div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="italiana" style="font-size:3.5rem; color:var(--gold-2);">12</div>
+      <div style="font-size:10px; letter-spacing:0.35em; text-transform:uppercase; opacity:0.7; margin-top:0.5rem;">Seats · Every Evening</div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div class="italiana" style="font-size:3.5rem; color:var(--gold-2);">7</div>
+      <div style="font-size:10px; letter-spacing:0.35em; text-transform:uppercase; opacity:0.7; margin-top:0.5rem;">Courses · One Tasting</div>
+    </div>
+    <div class="reveal reveal-delay-3">
+      <div class="italiana" style="font-size:3.5rem; color:var(--gold-2);">39</div>
+      <div style="font-size:10px; letter-spacing:0.35em; text-transform:uppercase; opacity:0.7; margin-top:0.5rem;">Years · Since 1987</div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="section section-cream">
+  <div class="narrow">
+    <p class="section-tag reveal">01 — Philosophy</p>
+    <h2 class="h1 reveal">Every dish begins with a <em class="text-gold">question.</em></h2>
+    <p class="p-italic op-90 mt-3 reveal reveal-delay-1">
+      What does this ingredient want to become? What memory does it carry? What silence does it need to shine?
+    </p>
+    <div class="divider mt-6"></div>
+  </div>
+
+  <div class="wide grid-3 mt-6">
+    <div class="reveal">
+      <p class="big-num">01</p>
+      <h3 class="h4 mt-2 mb-2">Seasonality</h3>
+      <p class="op-70">Nothing arrives before its time. Our menu shifts every three weeks with the rhythm of the land.</p>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <p class="big-num">02</p>
+      <h3 class="h4 mt-2 mb-2">Terroir</h3>
+      <p class="op-70">Every producer within 200 kilometres is a collaborator, not a supplier. We know their names, their soil, their weather.</p>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="big-num">03</p>
+      <h3 class="h4 mt-2 mb-2">Restraint</h3>
+      <p class="op-70">We practice subtraction, not addition. A dish is finished when nothing more can be taken away.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE DISHES -->
+<section class="section section-dark">
+  <div class="wide">
+    <div class="flex-between mb-6">
+      <div>
+        <p class="section-tag section-tag-dark reveal">02 — The Menu</p>
+        <h2 class="h1 reveal">Signature <em class="text-gold-2">dishes.</em></h2>
+      </div>
+      <p class="p-large reveal reveal-delay-1" style="max-width:400px;">
+        Three tastes from tonight's seven-course tasting. Every plate begins with an ingredient and ends with an emotion.
+      </p>
+    </div>
+
+    <div class="grid-3">
+      <a href="menu.html#amuse" class="dish-card reveal">
+        <div class="dish-img">
+          <span class="dish-number">I</span>
+          <img src="images/02-dish-amuse.jpg" alt="Sea Buckthorn & Butter">
+        </div>
+        <p class="mega-track" style="font-size:10px; text-transform:uppercase; opacity:0.55; margin-bottom:0.5rem;">Amuse — Course I</p>
+        <h3 class="h4 mb-1">Sea Buckthorn &amp; Butter</h3>
+        <p class="op-70" style="font-size:0.95rem;">A single bite — sour, salt, breath of smoke. Normandy butter meets sea buckthorn on sourdough from a 2019 mother.</p>
+      </a>
+
+      <a href="menu.html#main" class="dish-card reveal reveal-delay-1">
+        <div class="dish-img">
+          <span class="dish-number">IV</span>
+          <img src="images/05-dish-main.jpg" alt="Aged Beef & Bone Marrow">
+        </div>
+        <p class="mega-track" style="font-size:10px; text-transform:uppercase; opacity:0.55; margin-bottom:0.5rem;">Main — Course IV</p>
+        <h3 class="h4 mb-1">Aged Beef &amp; Bone Marrow</h3>
+        <p class="op-70" style="font-size:0.95rem;">Sixty-five days of patient waiting. Auvergne beef, roasted bone marrow, black garlic, and Cornish sea herbs.</p>
+      </a>
+
+      <a href="menu.html#dessert" class="dish-card reveal reveal-delay-2">
+        <div class="dish-img">
+          <span class="dish-number">VII</span>
+          <img src="images/08-dish-dessert.jpg" alt="Chocolate & Olive Oil">
+        </div>
+        <p class="mega-track" style="font-size:10px; text-transform:uppercase; opacity:0.55; margin-bottom:0.5rem;">Dessert — Course VII</p>
+        <h3 class="h4 mb-1">Chocolate &amp; Olive Oil</h3>
+        <p class="op-70" style="font-size:0.95rem;">72% Valrhona, cold-pressed Andalusian olive oil, Maldon flakes, cocoa nib crumble. Bitter meets bright.</p>
+      </a>
+    </div>
+
+    <div class="text-center mt-6 reveal">
+      <a href="menu.html" class="btn btn-cream" data-magnetic="0.2"><span>See Full Menu →</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- INTERIOR SHOWCASE -->
+<section class="section section-cream">
+  <div class="wide">
+    <div class="grid-2" style="align-items:center; gap:5rem;">
+      <div class="reveal">
+        <p class="section-tag">A Space Built for Twelve</p>
+        <h2 class="h1 mb-3">Where <em class="text-gold">silence</em> becomes an ingredient.</h2>
+        <p class="p-large mb-3">
+          Preserved oak floors from 1987. Twelve seats around a marble chef's counter. Brass pendants that flatter every plate. Candlelight that softens every hour.
+        </p>
+        <p class="p-large">
+          The dining room seats fewer guests than most restaurants have staff on the floor. This is intentional. Every service is a private performance.
+        </p>
+        <a href="story.html" class="btn-arrow mt-4" data-magnetic="0.15"><span>Read Our Story</span> <span>→</span></a>
+      </div>
+      <div>
+        <div class="clip-reveal">
+          <img src="images/10-interior-wide.jpg" alt="AURELIA interior" style="aspect-ratio:4/5; object-fit:cover; width:100%;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY — 6 UNIQUE PHOTOS -->
+<section class="section section-cream-2">
+  <div class="wide">
+    <div class="text-center mb-6">
+      <p class="section-tag reveal" style="justify-content:center;">The Experience</p>
+      <h2 class="h1 reveal">Moments from <em class="text-gold">tonight.</em></h2>
+    </div>
+    <div class="gallery-grid mt-6">
+      <div class="gallery-item big reveal"><img src="images/11-counter.jpg" alt="Chef counter" onerror="this.src='https://source.unsplash.com/1200x800/?restaurant,bar,marble'"></div>
+      <div class="gallery-item tall reveal reveal-delay-1"><img src="images/14-table.jpg" alt="Table setting" onerror="this.src='https://source.unsplash.com/600x1200/?table-setting,fine-dining,candlelight'"></div>
+      <div class="gallery-item reveal reveal-delay-2"><img src="images/15-hands.jpg" alt="Chef hands" onerror="this.src='https://source.unsplash.com/600x600/?chef-hands,plating,gourmet'"></div>
+      <div class="gallery-item reveal"><img src="images/16-ingredients.jpg" alt="Ingredients" onerror="this.src='https://source.unsplash.com/600x600/?fresh-ingredients,herbs,vegetables'"></div>
+      <div class="gallery-item wide reveal reveal-delay-1"><img src="images/12-kitchen.jpg" alt="Kitchen" onerror="this.src='https://source.unsplash.com/1200x600/?michelin-kitchen,chef,cooking'"></div>
+      <div class="gallery-item reveal reveal-delay-2"><img src="images/13-wine-cellar.jpg" alt="Wine cellar" onerror="this.src='https://source.unsplash.com/600x600/?wine-cellar,burgundy,vintage'"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHEF -->
+<section class="section section-cream">
+  <div class="wide">
+    <div class="grid-2" style="align-items:center; gap:5rem;">
+      <div>
+        <div class="clip-reveal">
+          <img src="images/09-chef.jpg" alt="Chef Aurélien Moreau" style="aspect-ratio:3/4; object-fit:cover; width:100%;">
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p class="section-tag">03 — The Chef</p>
+        <h2 class="h1 mb-1">Aurélien <em class="text-gold">Moreau.</em></h2>
+        <p class="p-italic op-70 mb-3" style="font-size:1.5rem;">Executive Chef · Two Michelin Stars</p>
+        <p class="mb-2">Born in Lyon. Trained under Alain Passard at L'Arpège. Twelve years in Copenhagen at Noma with René Redzepi.</p>
+        <p class="mb-2">At AURELIA, he cooks for one table at a time. Every service is a conversation between what the land gave us and what memory asks of us.</p>
+        <p class="p-italic text-gold mb-4" style="font-size:1.4rem;">"There is no menu. There is only tonight."</p>
+        <a href="chef.html" class="btn-arrow" data-magnetic="0.15"><span>Read Full Story</span> <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS MARQUEE -->
+<section style="background:var(--ink); color:var(--cream);">
+  <div class="marquee-wrap marquee-mask">
+    <div class="marquee">
+      <span class="marquee-quote">"One of Europe's most quietly radical restaurants." — LE MONDE</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"A masterclass in restraint." — MICHELIN GUIDE</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"Every dish is a memory." — THE WORLD'S 50 BEST</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"Moreau has changed French cuisine." — LE FIGARO</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"One of Europe's most quietly radical restaurants." — LE MONDE</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"A masterclass in restraint." — MICHELIN GUIDE</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"Every dish is a memory." — THE WORLD'S 50 BEST</span>
+      <span class="marquee-star">✦</span>
+      <span class="marquee-quote">"Moreau has changed French cuisine." — LE FIGARO</span>
+      <span class="marquee-star">✦</span>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="section section-cream">
+  <div class="wide">
+    <div class="text-center mb-6">
+      <p class="section-tag reveal" style="justify-content:center;">Recognition</p>
+      <h2 class="h1 reveal">Awards &amp; <em class="text-gold">honours.</em></h2>
+    </div>
+    <div class="grid-4 mt-6" style="text-align:center;">
+      <div class="reveal">
+        <p class="italiana text-gold" style="font-size:2.2rem;">2026</p>
+        <p class="serif h3 mt-1">Two Stars</p>
+        <p class="op-70 mt-1" style="font-size:0.9rem;">Michelin Guide · Confirmed</p>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p class="italiana text-gold" style="font-size:2.2rem;">2025</p>
+        <p class="serif h3 mt-1">#23</p>
+        <p class="op-70 mt-1" style="font-size:0.9rem;">World's 50 Best Restaurants</p>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <p class="italiana text-gold" style="font-size:2.2rem;">2025</p>
+        <p class="serif h3 mt-1">Best Chef</p>
+        <p class="op-70 mt-1" style="font-size:0.9rem;">France · Gault &amp; Millau</p>
+      </div>
+      <div class="reveal reveal-delay-3">
+        <p class="italiana text-gold" style="font-size:2.2rem;">2024</p>
+        <p class="serif h3 mt-1">Second Star</p>
+        <p class="op-70 mt-1" style="font-size:0.9rem;">Michelin Guide</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KITCHEN SHOWCASE -->
+<section class="section section-dark">
+  <div class="wide">
+    <div class="grid-2" style="align-items:center; gap:5rem;">
+      <div>
+        <div class="clip-reveal">
+          <img src="images/12-kitchen.jpg" alt="AURELIA kitchen" style="aspect-ratio:4/5; object-fit:cover; width:100%;" onerror="this.src='https://source.unsplash.com/800x1000/?michelin-kitchen,chef,professional'">
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p class="section-tag section-tag-dark">Behind the Pass</p>
+        <h2 class="h1 mb-3">Sixteen hands. <em class="text-gold-2">One conversation.</em></h2>
+        <p class="p-large op-80 mb-3">
+          Chef Moreau leads a team of eight — most trained in Copenhagen alongside him. Every course is plated by hand, at the pass, in view of the guests.
+        </p>
+        <p class="p-large op-80 mb-4">
+          The kitchen begins at nine each morning. Fermentations from three months ago meet ingredients that arrived at dawn. By eighteen thirty, the room falls silent.
+        </p>
+        <a href="journal.html" class="btn-arrow btn-arrow-cream" data-magnetic="0.15"><span>Read Our Journal</span> <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WINE CELLAR -->
+<section class="section section-cream">
+  <div class="wide">
+    <div class="grid-2" style="align-items:center; gap:5rem;">
+      <div class="reveal">
+        <p class="section-tag">The Cellar</p>
+        <h2 class="h1 mb-3">A century of <em class="text-gold">French wine.</em></h2>
+        <p class="p-large mb-3">
+          Sommelier Marion Delacroix curates over 800 references — from natural Loire whites to rare Burgundies dating back to 1978. Every glass is chosen to converse with the plate before it.
+        </p>
+        <p class="p-large mb-3">
+          Three pairing journeys are offered: Classic (€165), Sommelier's Choice (€245), and Rare Cellar (€485).
+        </p>
+        <a href="menu.html" class="btn btn-outline mt-3" data-magnetic="0.2"><span>Explore Pairings</span></a>
+      </div>
+      <div>
+        <div class="clip-reveal">
+          <img src="images/13-wine-cellar.jpg" alt="Wine cellar" style="aspect-ratio:1/1; object-fit:cover; width:100%;" onerror="this.src='https://source.unsplash.com/800x800/?wine-cellar,burgundy,vintage-wine'">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="section section-cream-2" style="padding:6rem 3rem;">
+  <div class="pull-quote reveal">
+    "It is the only restaurant in Paris where I no longer feel the need to look at the menu."
+    <p style="font-family:'Inter', sans-serif; font-size:11px; letter-spacing:0.3em; text-transform:uppercase; color:var(--ink); opacity:0.5; margin-top:2rem; font-style:normal;">Camille Rousseau · Guest since 1994</p>
+  </div>
+</section>
+
+<!-- CTA RESERVE -->
+<section class="section section-dark" style="padding:10rem 3rem;">
+  <div class="narrow text-center">
+    <p class="section-tag section-tag-dark reveal" style="justify-content:center;">04 — Reserve</p>
+    <h2 class="h-hero reveal mb-3">Reserve<br><em class="text-gold-2">your evening.</em></h2>
+    <p class="p-large op-80 reveal reveal-delay-1" style="max-width:540px; margin:0 auto 3rem;">
+      Twelve seats. One seating per evening. Reservations open three months in advance and typically fill within days.
+    </p>
+    <div class="reveal reveal-delay-2">
+      <a href="reservations.html" class="btn btn-cream" data-magnetic="0.2"><span>Book a Table →</span></a>
+    </div>
+    <p class="mt-6 op-60" style="font-size:0.9rem;">Or call directly: <span class="text-gold-2">+33 1 42 00 00 00</span></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wide">
+    <div class="footer-huge">AURELIA</div>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">AURELIA</p>
+        <p style="font-size:0.9rem; opacity:0.6; max-width:250px;">Modern European tasting menu. Twelve seats. Every evening.</p>
+      </div>
+      <div>
+        <p class="footer-label">Discover</p>
+        <ul>
+          <li><a href="menu.html">Tasting Menu</a></li>
+          <li><a href="chef.html">The Chef</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="journal.html">Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-label">Visit</p>
+        <ul>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="contact.html">Private Events</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-label">Address</p>
+        <ul>
+          <li>12 Rue de la Providence</li>
+          <li>75006 Paris, France</li>
+          <li>+33 1 42 00 00 00</li>
+          <li>hello@aurelia-paris.fr</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Restaurant AURELIA · Michelin Guide 2024–2026</p>
+      <p>Privacy · Terms · Cookies</p>
+    </div>
+  </div>
+</footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

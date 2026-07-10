@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chef Aurélien Moreau — AURELIA</title>
+<meta name="description" content="Chef Aurélien Moreau — Executive Chef at AURELIA. Two Michelin Stars.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+<body class="hero-dark" data-page="internal">
+
+<div id="cursor-dot"></div><div id="cursor-ring"></div>
+
+<div id="loader">
+  <div><span class="letter">A</span><span class="letter">U</span><span class="letter">R</span><span class="letter">E</span><span class="letter">L</span><span class="letter">I</span><span class="letter">A</span></div>
+  <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
+</div>
+
+<header id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="story.html" class="nav-link">Story</a>
+      <a href="chef.html" class="nav-link active">Chef</a>
+      <a href="reservations.html" class="nav-link">Reserve</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="reservations.html" class="btn-nav" data-magnetic="0.2"><span>Book a Table</span></a>
+      <button id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer">
+  <button id="drawer-close">&times;</button>
+  <nav>
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html">Story</a>
+    <a href="chef.html">Chef</a><a href="reservations.html">Reservations</a>
+    <a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+  </nav>
+</div>
+
+<main>
+
+<section class="hero">
+  <div class="hero-bg ken-burns"><img src="images/09-chef.jpg" alt="Chef Aurélien Moreau"></div>
+  <div class="hero-content">
+    <p class="hero-fade mega-track mb-2" style="font-size:11px; text-transform:uppercase; opacity:0.85;">Executive Chef · Two Michelin Stars</p>
+    <h1 class="serif h-hero italic text-gold-2">
+      <span class="hero-line"><span class="reveal-word"><span>Aurélien</span></span></span>
+      <span class="hero-line"><span class="reveal-word"><span>Moreau.</span></span></span>
+    </h1>
+    <p class="hero-fade mt-3" style="max-width:540px; font-size:1.15rem; opacity:0.9;">
+      Born in Lyon, 1978. Trained in Paris. Perfected in Copenhagen. Now cooking for twelve seats every evening in Saint-Germain-des-Prés.
+    </p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="narrow">
+    <p class="section-tag reveal">01 — Beginnings · Lyon, 1978</p>
+    <h2 class="h1 mb-4 reveal">The grandmother's <em class="text-gold">kitchen.</em></h2>
+    <div class="p-large reveal reveal-delay-1">
+      <p class="mb-3">Aurélien was born in Lyon in the summer of 1978, the youngest of three children. His father worked in insurance; his mother taught primary school. Neither cooked with particular passion.</p>
+      <p class="mb-3">His grandmother did. Every Sunday, in a narrow apartment above a bookstore in the Croix-Rousse district, she would spend six hours preparing a meal that lasted four. Aurélien was seven when she first handed him a knife.</p>
+      <p>"She never called it teaching," he says now. "She would say — <em>'sit here, watch, breathe.'</em> That was the lesson."</p>
+    </div>
+  </div>
+  <div class="pull-quote reveal mt-6">"My grandmother taught me that patience is the first ingredient."</div>
+</section>
+
+<section style="padding:0;">
+  <div class="clip-reveal"><img src="images/15-hands.jpg" alt="Chef hands" style="width:100%; aspect-ratio:21/9; object-fit:cover;" onerror="this.src='https://source.unsplash.com/1920x820/?chef-hands,plating,gourmet-food'"></div>
+</section>
+
+<section class="section section-cream-2">
+  <div class="narrow">
+    <p class="section-tag reveal">02 — The Apprenticeship · Paris, 1996–2004</p>
+    <h2 class="h1 mb-4 reveal">Three years peeling <em class="text-gold">vegetables.</em></h2>
+    <div class="p-large reveal reveal-delay-1">
+      <p class="mb-3">At eighteen, Aurélien moved to Paris to train at Alain Passard's L'Arpège — then, as now, one of the most quietly radical kitchens in France. Passard had recently made his famous decision to remove red meat from the menu entirely, focusing instead on vegetables.</p>
+      <p class="mb-3">Aurélien's first assignment was the vegetable station. He stayed there for three years. Peeling. Cutting. Understanding what a beet tastes like in April versus November.</p>
+      <p>"Passard didn't teach us recipes. He taught us to see. By year three, I could tell you which farm a bunch of radishes came from just by looking at the leaves."</p>
+    </div>
+  </div>
+  <div class="pull-quote reveal mt-6">"I spent three years peeling vegetables. It was the greatest gift."</div>
+</section>
+
+<section style="padding:0;">
+  <div class="clip-reveal"><img src="images/16-ingredients.jpg" alt="Ingredients" style="width:100%; aspect-ratio:21/9; object-fit:cover;" onerror="this.src='https://source.unsplash.com/1920x820/?fresh-vegetables,ingredients,herbs'"></div>
+</section>
+
+<section class="section section-cream">
+  <div class="narrow">
+    <p class="section-tag reveal">03 — Copenhagen Years · 2008–2020</p>
+    <h2 class="h1 mb-4 reveal">Twelve years listening to <em class="text-gold">the land.</em></h2>
+    <div class="p-large reveal reveal-delay-1">
+      <p class="mb-3">In 2008, René Redzepi called. Noma was three years old and just beginning to be known outside Denmark. Aurélien flew to Copenhagen for a two-week trial. He stayed for twelve years.</p>
+      <p class="mb-3">Those years transformed him. He learned fermentation — the seventy-eight jars in Noma's cellar became his obsession. He learned foraging, spending mornings in Danish forests with the restaurant's team.</p>
+      <p>"René taught me that terroir isn't a marketing term. It's a discipline. You listen, and the land tells you what to cook."</p>
+    </div>
+  </div>
+  <div class="pull-quote reveal mt-6">"Denmark taught me to listen — to the land, to the season, to silence."</div>
+</section>
+
+<section style="padding:0;">
+  <div class="clip-reveal"><img src="images/12-kitchen.jpg" alt="Kitchen" style="width:100%; aspect-ratio:21/9; object-fit:cover;" onerror="this.src='https://source.unsplash.com/1920x820/?michelin-kitchen,chef-cooking,fine-dining'"></div>
+</section>
+
+<section class="section section-cream-2">
+  <div class="narrow">
+    <p class="section-tag reveal">04 — Return to Paris · 2020–Present</p>
+    <h2 class="h1 mb-4 reveal">Twelve seats. <em class="text-gold">One tasting.</em></h2>
+    <div class="p-large reveal reveal-delay-1">
+      <p class="mb-3">In late 2020, Aurélien returned to Paris to meet with Sophie Aurelia. He agreed to take over on three conditions: reduce the dining room to twelve seats, serve one tasting menu that changed with the season, and never open for lunch.</p>
+      <p class="mb-3">Michelin awarded AURELIA one star within eighteen months. A second star followed the year after.</p>
+      <p>Today, at forty-eight, Aurélien cooks four services a week for twelve guests at a time. He has said, more than once, that he expects to do this until he can no longer stand.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="wide">
+    <div class="text-center mb-6">
+      <p class="section-tag reveal" style="justify-content:center;">Recognition</p>
+      <h2 class="h1 reveal">Awards &amp; <em class="text-gold">honours.</em></h2>
+    </div>
+    <div class="timeline mt-6" style="max-width:800px; margin:0 auto;">
+      <div class="timeline-item reveal">
+        <p class="timeline-year">2023</p>
+        <p class="timeline-title">Michelin One Star</p>
+        <p class="timeline-text">Fastest new restaurant to receive a star in 2023, awarded within 18 months of Aurélien's arrival.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <p class="timeline-year">2024</p>
+        <p class="timeline-title">Michelin Two Stars</p>
+        <p class="timeline-text">One of only three Paris restaurants promoted directly from one star to two in the 2024 guide.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <p class="timeline-year">2024</p>
+        <p class="timeline-title">The World's 50 Best · #47</p>
+        <p class="timeline-text">First appearance on the World's 50 Best Restaurants list.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <p class="timeline-year">2025</p>
+        <p class="timeline-title">The World's 50 Best · #23</p>
+        <p class="timeline-text">Climbed 24 places in a single year.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <p class="timeline-year">2025</p>
+        <p class="timeline-title">Best Chef France — Gault &amp; Millau</p>
+        <p class="timeline-text">Named Best Chef in France by the historic French dining guide.</p>
+      </div>
+      <div class="timeline-item reveal" style="padding-bottom:0;">
+        <p class="timeline-year">2026</p>
+        <p class="timeline-title">Two Stars Confirmed</p>
+        <p class="timeline-text">Michelin Guide 2026 confirms two stars for the third consecutive year.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wide">
+    <div class="text-center mb-6">
+      <p class="section-tag section-tag-dark reveal" style="justify-content:center;">Influences</p>
+      <h2 class="h1 reveal">The three <em class="text-gold-2">mentors.</em></h2>
+    </div>
+    <div class="grid-3 mt-6">
+      <div class="reveal" style="padding:3rem; border:1px solid rgba(245,239,228,0.15);">
+        <p class="italiana text-gold-2 mb-2" style="font-size:3rem;">I.</p>
+        <h3 class="h3 mb-1">Alain Passard</h3>
+        <p class="italiana italic op-70 mb-3" style="font-size:1rem;">Vegetables · L'Arpège, Paris</p>
+        <p class="op-80" style="font-size:0.95rem;">"He taught me that the most complex flavor in the world is a perfect carrot, harvested that morning, cooked exactly right."</p>
+      </div>
+      <div class="reveal reveal-delay-1" style="padding:3rem; border:1px solid rgba(245,239,228,0.15);">
+        <p class="italiana text-gold-2 mb-2" style="font-size:3rem;">II.</p>
+        <h3 class="h3 mb-1">René Redzepi</h3>
+        <p class="italiana italic op-70 mb-3" style="font-size:1rem;">Fermentation &amp; Terroir · Noma, Copenhagen</p>
+        <p class="op-80" style="font-size:0.95rem;">"René showed me that the kitchen is not the beginning. The forest, the field, the fisherman — those come first."</p>
+      </div>
+      <div class="reveal reveal-delay-2" style="padding:3rem; border:1px solid rgba(245,239,228,0.15);">
+        <p class="italiana text-gold-2 mb-2" style="font-size:3rem;">III.</p>
+        <h3 class="h3 mb-1">Michel Bras</h3>
+        <p class="italiana italic op-70 mb-3" style="font-size:1rem;">Landscape as Cuisine · Laguiole, France</p>
+        <p class="op-80" style="font-size:0.95rem;">"Bras writes his menu as if he were painting his own village. His gargouillou changed how I understood a dish."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream" style="padding:8rem 3rem;">
+  <div class="narrow text-center">
+    <p class="section-tag reveal" style="justify-content:center;">Cook with Aurélien</p>
+    <h2 class="h-hero reveal mb-3">Twelve seats <em class="text-gold">every evening.</em></h2>
+    <p class="p-large op-80 reveal reveal-delay-1 mb-4" style="max-width:540px; margin:0 auto;">
+      Aurélien himself is at the pass for every service.
+    </p>
+    <div class="reveal reveal-delay-2"><a href="reservations.html" class="btn btn-primary" data-magnetic="0.2"><span>Reserve Your Evening →</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wide">
+    <div class="footer-huge">AURELIA</div>
+    <div class="footer-grid">
+      <div><p class="footer-brand">AURELIA</p><p style="font-size:0.9rem; opacity:0.6; max-width:250px;">Modern European tasting menu. Twelve seats. Every evening.</p></div>
+      <div><p class="footer-label">Discover</p><ul><li><a href="menu.html">Tasting Menu</a></li><li><a href="chef.html">The Chef</a></li><li><a href="story.html">Our Story</a></li><li><a href="journal.html">Journal</a></li></ul></div>
+      <div><p class="footer-label">Visit</p><ul><li><a href="reservations.html">Reservations</a></li><li><a href="contact.html">Contact</a></li><li><a href="contact.html#faq">FAQ</a></li></ul></div>
+      <div><p class="footer-label">Address</p><ul><li>12 Rue de la Providence</li><li>75006 Paris, France</li><li>+33 1 42 00 00 00</li><li>hello@aurelia-paris.fr</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Restaurant AURELIA · Michelin Guide 2024–2026</p><p>Privacy · Terms</p></div>
+  </div>
+</footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — AURELIA</title>
+<meta name="description" content="Contact AURELIA restaurant in Paris. Reservations, private events, press inquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+<body data-page="internal">
+
+<div id="cursor-dot"></div><div id="cursor-ring"></div>
+
+<div id="loader">
+  <div><span class="letter">A</span><span class="letter">U</span><span class="letter">R</span><span class="letter">E</span><span class="letter">L</span><span class="letter">I</span><span class="letter">A</span></div>
+  <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
+</div>
+
+<header id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="story.html" class="nav-link">Story</a>
+      <a href="chef.html" class="nav-link">Chef</a>
+      <a href="reservations.html" class="nav-link">Reservations</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="reservations.html" class="btn-nav"><span>Reserve</span></a>
+      <button id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer">
+  <button id="drawer-close">&times;</button>
+  <nav>
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html">Story</a>
+    <a href="chef.html">Chef</a><a href="reservations.html">Reservations</a>
+    <a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+  </nav>
+</div>
+
+<main>
+
+<section class="page-hero">
+  <div class="wide">
+    <p class="section-tag hero-fade">Contact</p>
+    <h1 class="h-hero">
+      <span class="hero-line"><span class="reveal-word"><span>How to</span></span></span>
+      <span class="hero-line"><span class="reveal-word italic text-gold"><span>find us.</span></span></span>
+    </h1>
+    <p class="p-large hero-fade mt-3" style="max-width:620px;">
+      Reach us for reservations, private events, press, or simply to say hello.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section class="section section-cream">
+  <div class="wide">
+    <div class="grid-2" style="gap:1.5rem;">
+      <div class="reveal" style="padding:3rem; border:1px solid rgba(26,21,18,0.1); background:var(--cream);">
+        <p class="mega-track text-gold mb-2" style="font-size:11px; text-transform:uppercase;">Reservations</p>
+        <h3 class="h3 mb-3">Book your evening</h3>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <p><a href="tel:+33142000000" class="nav-link">+33 1 42 00 00 00</a></p>
+          <p><a href="mailto:reservations@aurelia-paris.fr" class="nav-link">reservations@aurelia-paris.fr</a></p>
+          <p class="op-70 mt-2" style="font-size:0.9rem;">Phone hours: Tuesday–Saturday · 14:00–18:00</p>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1" style="padding:3rem; border:1px solid rgba(26,21,18,0.1); background:var(--cream);">
+        <p class="mega-track text-gold mb-2" style="font-size:11px; text-transform:uppercase;">Private Events</p>
+        <h3 class="h3 mb-3">Restaurant buyouts</h3>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <p><a href="tel:+33142000001" class="nav-link">+33 1 42 00 00 01</a></p>
+          <p><a href="mailto:events@aurelia-paris.fr" class="nav-link">events@aurelia-paris.fr</a></p>
+          <p class="op-70 mt-2" style="font-size:0.9rem;">Full restaurant buyouts available on Mondays. Wine dinners quarterly.</p>
+        </div>
+      </div>
+      <div class="reveal" style="padding:3rem; border:1px solid rgba(26,21,18,0.1); background:var(--cream);">
+        <p class="mega-track text-gold mb-2" style="font-size:11px; text-transform:uppercase;">Press &amp; Media</p>
+        <h3 class="h3 mb-3">Editorial inquiries</h3>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <p><a href="mailto:press@aurelia-paris.fr" class="nav-link">press@aurelia-paris.fr</a></p>
+          <p class="op-70 mt-2" style="font-size:0.9rem;">Press kit and high-resolution imagery available on request. Please allow 5 business days for response.</p>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1" style="padding:3rem; border:1px solid rgba(26,21,18,0.1); background:var(--cream);">
+        <p class="mega-track text-gold mb-2" style="font-size:11px; text-transform:uppercase;">General</p>
+        <h3 class="h3 mb-3">Say hello</h3>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <p><a href="mailto:hello@aurelia-paris.fr" class="nav-link">hello@aurelia-paris.fr</a></p>
+          <p>12 Rue de la Providence</p>
+          <p>75006 Paris, France</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section section-cream-2">
+  <div class="wide">
+    <div class="grid-2" style="align-items:center; gap:4rem;">
+      <div class="reveal">
+        <p class="section-tag">Location</p>
+        <h2 class="h1 mb-4">In Saint-Germain-<em class="text-gold">des-Prés.</em></h2>
+        <div style="display:flex; flex-direction:column; gap:2rem;">
+          <div>
+            <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Address</p>
+            <p style="font-size:1.15rem;">12 Rue de la Providence</p>
+            <p style="font-size:1.15rem;">75006 Paris, France</p>
+          </div>
+          <div>
+            <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Getting Here</p>
+            <p><strong class="text-gold">Metro:</strong> Saint-Sulpice (Line 4) — 3 min walk</p>
+            <p><strong class="text-gold">Bus:</strong> Lines 63, 84, 86, 87</p>
+            <p><strong class="text-gold">Valet parking:</strong> Available (€15)</p>
+          </div>
+          <div>
+            <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Accessibility</p>
+            <p>Ground floor · Fully wheelchair accessible</p>
+            <p>Guide dogs welcome</p>
+          </div>
+          <div>
+            <p class="mega-track mb-1" style="font-size:11px; text-transform:uppercase; opacity:0.6;">Opening Hours</p>
+            <p>Tuesday – Saturday · 18:30 – 22:30</p>
+            <p style="font-size:0.9rem; opacity:0.7;">Closed Sunday, Monday, all of August</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1">
+        <div style="aspect-ratio:1/1; background:var(--ink); position:relative; overflow:hidden;">
+          <div style="position:absolute; inset:0; background-image:linear-gradient(rgba(184,137,90,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(184,137,90,0.15) 1px, transparent 1px); background-size:40px 40px;"></div>
+          <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); display:flex; flex-direction:column; align-items:center;">
+            <div style="width:16px; height:16px; background:var(--gold-2); border-radius:50%; box-shadow:0 0 0 10px rgba(184,137,90,0.2); margin-bottom:1rem;"></div>
+            <p class="mega-track text-gold-2" style="font-size:11px; text-transform:uppercase;">AURELIA</p>
+            <p class="text-cream" style="font-size:0.75rem; opacity:0.6; margin-top:0.5rem; letter-spacing:0.15em;">12 RUE DE LA PROVIDENCE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section section-cream">
+  <div class="narrow">
+    <p class="section-tag reveal">Common Questions</p>
+    <h2 class="h1 reveal mb-4">Everything <em class="text-gold">else.</em></h2>
+
+    <div class="accordion">
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Dress code<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Smart casual. Jackets are not required for gentlemen. We ask that guests avoid shorts, athletic wear, and beach attire out of respect for the room.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Cancellation policy<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Free cancellation until 48 hours before your reservation. Deposits are forfeited if cancelled within 48 hours or in case of no-show. To modify or cancel, please email reservations@aurelia-paris.fr.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Corkage fee<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">€45 per 750ml bottle, for wines not on our list. We happily welcome guests who wish to bring a bottle of personal significance.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Private dining &amp; buyouts<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">The entire restaurant (12 seats) can be reserved for private events on Mondays. Minimum spend: €4,500 (menu + wine pairings). Contact events@aurelia-paris.fr.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Gift certificates<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Available in denominations of €285 (one tasting), €450 (tasting + classic wine pairing), and €530 (tasting + sommelier's choice). Delivered by hand in a linen envelope.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Children<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">We welcome guests aged 12 and above. The tasting menu format is not adapted for younger children. For family celebrations, please consider our Monday private buyouts.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Photography during service<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Discreet photography of your own dishes is welcomed. We ask that flash and phone calls be avoided out of respect for other guests. Full press photography by appointment only.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Vegan &amp; dietary adaptations<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Full vegetarian, vegan, pescatarian, gluten-free, and dairy-free tastings available with 48 hours' notice. Every restriction is treated as a creative challenge, not a limitation.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Group bookings<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Groups of 6 or more require full pre-payment. Groups of 8+ occupy more than half the room and are subject to a minimum spend.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Late arrivals<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">The kitchen begins service at your reserved time. We can accommodate arrivals up to 15 minutes late; beyond that, courses may be adjusted.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Payment methods<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">All major credit cards (Visa, Mastercard), Apple Pay, Google Pay, and cash. We do not accept American Express in the dining room.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Loyalty program<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">We do not have a formal loyalty program. Our position is that every guest deserves the same care, regardless of visit count. Returning guests may find that we remember their preferences without being asked.</div>
+      </div>
+      <div class="accordion-item reveal">
+        <button class="accordion-btn">Chef's table<span class="accordion-icon">+</span></button>
+        <div class="accordion-body">Our entire 12-seat room is effectively a chef's table — Aurélien is often at the pass throughout service. For a dedicated chef's counter experience, request seats 1–4 when reserving.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="section section-cream-2">
+  <div class="narrow">
+    <p class="section-tag reveal">Or Send a Note</p>
+    <h2 class="h1 reveal mb-4">Get in <em class="text-gold">touch.</em></h2>
+
+    <form class="reveal" style="display:flex; flex-direction:column; gap:2rem;">
+      <div class="grid-2" style="gap:1.5rem;">
+        <input class="input" type="text" placeholder="Full name" required>
+        <input class="input" type="email" placeholder="Email" required>
+      </div>
+      <select class="input" style="appearance:auto;" required>
+        <option value="">Subject</option>
+        <option>Reservation Inquiry</option>
+        <option>Private Event</option>
+        <option>Press &amp; Media</option>
+        <option>General</option>
+        <option>Other</option>
+      </select>
+      <textarea class="input" rows="5" placeholder="Your message..." required></textarea>
+      <button type="submit" class="btn btn-primary" style="align-self:start;"><span>Send Message</span></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wide">
+    <div class="footer-huge">AURELIA</div>
+    <div class="footer-grid">
+      <div><p class="footer-brand">AURELIA</p><p style="font-size:0.9rem; opacity:0.6; max-width:250px;">Modern European tasting menu. Twelve seats. Every evening.</p></div>
+      <div><p class="footer-label">Discover</p><ul>
+        <li><a href="menu.html">Tasting Menu</a></li><li><a href="chef.html">The Chef</a></li>
+        <li><a href="story.html">Our Story</a></li><li><a href="journal.html">Journal</a></li></ul></div>
+      <div><p class="footer-label">Visit</p><ul>
+        <li><a href="reservations.html">Reservations</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html#faq">FAQ</a></li></ul></div>
+      <div><p class="footer-label">Address</p><ul>
+        <li>12 Rue de la Providence</li><li>75006 Paris, France</li>
+        <li>+33 1 42 00 00 00</li><li>hello@aurelia-paris.fr</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Restaurant AURELIA · Michelin Guide 2024–2026</p><p>Privacy · Terms</p></div>
+  </div>
+</footer>
+
+<script src="shared.js"></script>
+</body>
+</html>
